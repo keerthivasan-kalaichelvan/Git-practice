@@ -1,0 +1,60 @@
+========== Fri Nov  7 17:41:40 UTC 2025 ==========
+System Health Check Starting...
+
+CPU Usage:
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory (free -h):
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       501Mi       7.1Gi       3.5Mi       259Mi       7.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Disk usage for /:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+Currently logged in users:
+keerthi  pts/1        2025-11-06 16:14
+
+Ending System Health check...
+
+========== Fri Nov  7 17:41:57 UTC 2025 ==========
+System Health Check Starting...
+
+CPU Usage:
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory (free -h):
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       504Mi       7.1Gi       3.5Mi       259Mi       7.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Disk usage for /:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+Currently logged in users:
+keerthi  pts/1        2025-11-06 16:14
+
+Ending System Health check...
+
+========== Fri Nov  7 17:43:24 UTC 2025 ==========
+System Health Check Starting...
+
+CPU Usage:
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory (free -h):
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       500Mi       7.1Gi       3.5Mi       259Mi       7.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Disk usage for /:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+Currently logged in users:
+keerthi  pts/1        2025-11-06 16:14
+
+Ending System Health check...
+

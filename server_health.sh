@@ -2,7 +2,7 @@
 #set -euo pipefail   
 #optionally enable strict mode during testing
 
-LOG_DIR="$HOME/devops-learning/week1/day1/logs"
+LOG_DIR="$HOME/devops-learning/week1/day2/git-practice"
 LOG_FILE="$LOG_DIR/server_health.log"
 
 # ensure log dir exists
